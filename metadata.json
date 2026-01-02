@@ -1,0 +1,8 @@
+{
+  "name": "Pantry Party",
+  "description": "A collaborative kitchen companion where friends join rooms to list ingredients and vote on AI-generated recipe ideas in real-time.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
